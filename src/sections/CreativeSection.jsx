@@ -2,8 +2,9 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import FadeUp from "../components/motion/FadeUp";
-import { creativeGallery, featuredCreativeWork } from "../data/creative";
+import { creativeGallery, creativeShowcases, featuredCreativeWork } from "../data/creative";
 import { cn } from "../lib/cn";
+import { PORTFOLIO_EVENT_OPEN_CREATIVE } from "../lib/portfolioEvents";
 
 const MEDIUM_SHOWCASES = [
   {
@@ -144,6 +145,20 @@ function ClickableCreativeCard({ children, className = "", onOpen }) {
 
 export default function CreativeSection() {
   const [activeWork, setActiveWork] = useState(null);
+
+  useEffect(() => {
+    function handleOpenCreative(event) {
+      const workId = event.detail?.id;
+      const matchedWork = creativeShowcases.find((work) => work.id === workId);
+
+      if (matchedWork) {
+        setActiveWork(matchedWork);
+      }
+    }
+
+    window.addEventListener(PORTFOLIO_EVENT_OPEN_CREATIVE, handleOpenCreative);
+    return () => window.removeEventListener(PORTFOLIO_EVENT_OPEN_CREATIVE, handleOpenCreative);
+  }, []);
 
   return (
     <section className="section-anchor section-shell border-b border-white/[0.04]" id="creative">

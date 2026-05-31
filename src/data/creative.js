@@ -92,3 +92,8 @@ export const creativeGallery = [
     fullWork: "/creative-docs/befit-banner-variant.pdf",
   },
 ];
+
+export const creativeShowcases = [
+  ...featuredCreativeWork.images,
+  ...creativeGallery,
+];

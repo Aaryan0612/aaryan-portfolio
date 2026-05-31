@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Command } from "cmdk";
 import { AnimatePresence, motion } from "framer-motion";
-import { getCommandGroups } from "../../constants/navigation";
+import { getCommandGroups, rankCommandMatch } from "../../constants/navigation";
 import { useCommand } from "../../context/CommandContext";
 import { useReducedMotionSafe } from "../../hooks/useReducedMotionSafe";
 import { cn } from "../../lib/cn";
@@ -79,8 +79,11 @@ export default function CommandPalette() {
               label="Command palette"
               className="overflow-hidden"
               shouldFilter={true}
-              value={query}
-              onValueChange={setQuery}
+              filter={(value, search, keywords) => {
+                const [type = "navigation", ...labelParts] = value.split("::");
+                const label = labelParts.join("::");
+                return rankCommandMatch(label, search, keywords, type);
+              }}
             >
               <div className="flex h-14 items-center gap-3 border-b border-hairline px-4">
                 <svg
@@ -98,7 +101,7 @@ export default function CommandPalette() {
                   autoFocus
                   value={query}
                   onValueChange={setQuery}
-                  placeholder="Search commands, projects, or sections..."
+                  placeholder="Search projects, creative work, skills, or commands..."
                   className="w-full border-none bg-transparent text-[15px] text-ink outline-none placeholder:text-ink-faint"
                 />
                 <button type="button" aria-label="Close command palette" onClick={close}>
@@ -111,7 +114,9 @@ export default function CommandPalette() {
                   No results found.
                 </Command.Empty>
 
-                {groups.map((group) => (
+                {groups
+                  .filter((group) => group.label !== "Hidden" || query.trim())
+                  .map((group) => (
                   <Command.Group key={group.label} heading={group.label} className="mb-5">
                     <div className="mono-label px-2 pb-2 text-ink-faint">{group.label}</div>
                     <div className="space-y-1">
@@ -121,13 +126,14 @@ export default function CommandPalette() {
                         return (
                           <Command.Item
                             key={item.id}
-                            value={item.label}
+                            value={`${item.type}::${item.searchText ?? item.label}`}
+                            keywords={item.keywords ?? []}
                             onSelect={() => {
                               item.action();
                               close();
                             }}
                             className={cn(
-                              "group flex h-13 cursor-pointer items-center justify-between rounded-[8px] px-4 text-ink outline-none transition-colors",
+                              "group flex min-h-13 cursor-pointer items-center justify-between rounded-[8px] px-4 py-3 text-ink outline-none transition-colors",
                               "data-[selected=true]:bg-[rgba(124,111,247,0.10)] data-[selected=true]:text-accent"
                             )}
                           >
@@ -137,7 +143,14 @@ export default function CommandPalette() {
                                 strokeWidth={1.8}
                                 className="text-ink-faint transition-colors group-data-[selected=true]:text-accent"
                               />
-                              <span className="text-[14px] font-medium">{item.label}</span>
+                              <div>
+                                <span className="text-[14px] font-medium">{item.label}</span>
+                                {item.description ? (
+                                  <p className="mt-1 text-[12px] leading-[1.5] text-ink-faint group-data-[selected=true]:text-ink-muted">
+                                    {item.description}
+                                  </p>
+                                ) : null}
+                              </div>
                             </div>
                             {item.shortcut ? (
                               <span className="font-mono text-[12px] text-ink-faint group-data-[selected=true]:text-accent">

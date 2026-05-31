@@ -5,6 +5,7 @@ import FadeUp from "../components/motion/FadeUp";
 import { Badge } from "../components/ui/badge";
 import { cn } from "../lib/cn";
 import { projectLab, projects } from "../data/projects";
+import { PORTFOLIO_EVENT_FOCUS_LAB, PORTFOLIO_EVENT_OPEN_PROJECT } from "../lib/portfolioEvents";
 
 const STATUS_CONFIG = {
   "In Progress": {
@@ -330,6 +331,7 @@ function StandardProjectCard({ project, onOpen }) {
 
 export default function ProjectsSection() {
   const [modalProjectId, setModalProjectId] = useState("");
+  const [highlightedLabId, setHighlightedLabId] = useState("");
   const orderedProjects = [...projects].sort((a, b) => a.order - b.order);
   const primaryProject = orderedProjects[0];
   const secondaryFeatured = orderedProjects.slice(1, 3);
@@ -355,6 +357,39 @@ export default function ProjectsSection() {
       window.removeEventListener("keydown", handleKeydown);
     };
   }, [modalProjectId]);
+
+  useEffect(() => {
+    function handleOpenProject(event) {
+      const projectId = event.detail?.id;
+
+      if (!projectId || !projects.some((project) => project.id === projectId)) {
+        return;
+      }
+
+      setModalProjectId(projectId);
+    }
+
+    function handleFocusLab(event) {
+      const projectId = event.detail?.id;
+
+      if (!projectId || !projectLab.some((project) => project.id === projectId)) {
+        return;
+      }
+
+      setHighlightedLabId(projectId);
+      window.setTimeout(() => {
+        setHighlightedLabId((current) => (current === projectId ? "" : current));
+      }, 1800);
+    }
+
+    window.addEventListener(PORTFOLIO_EVENT_OPEN_PROJECT, handleOpenProject);
+    window.addEventListener(PORTFOLIO_EVENT_FOCUS_LAB, handleFocusLab);
+
+    return () => {
+      window.removeEventListener(PORTFOLIO_EVENT_OPEN_PROJECT, handleOpenProject);
+      window.removeEventListener(PORTFOLIO_EVENT_FOCUS_LAB, handleFocusLab);
+    };
+  }, []);
 
   return (
     <section className={cn("section-anchor section-shell border-b border-white/[0.04]", modalProjectId && "projects-modal-open")} id="projects">
@@ -414,8 +449,10 @@ export default function ProjectsSection() {
                 <article
                   className={cn(
                     "interactive-card rounded-[8px] border border-hairline border-l-2 bg-surface-1 p-4 hover:bg-surface-2",
-                    config.border
+                    config.border,
+                    highlightedLabId === item.id && "border-white/[0.18] bg-white/[0.03] shadow-[0_0_0_1px_rgba(124,111,247,0.18),0_0_24px_rgba(124,111,247,0.12)]"
                   )}
+                  id={`lab-${item.id}`}
                   key={item.id}
                 >
                   <span className={cn("font-mono text-[10px] font-medium uppercase tracking-[0.12em]", config.text)}>
