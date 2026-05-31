@@ -1,10 +1,14 @@
 import { useEffect } from "react";
 import { useCommand } from "../context/CommandContext";
 
-export function useCommandHotkeys() {
+export function useCommandHotkeys(enabled = true) {
   const { toggle, close, isOpen } = useCommand();
 
   useEffect(() => {
+    if (!enabled) {
+      return undefined;
+    }
+
     function onKeyDown(event) {
       const isModifier = event.metaKey || event.ctrlKey;
 
@@ -22,5 +26,5 @@ export function useCommandHotkeys() {
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [close, isOpen, toggle]);
+  }, [close, enabled, isOpen, toggle]);
 }

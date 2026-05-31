@@ -43,7 +43,7 @@ export function useActiveSection() {
         }
       },
       {
-        rootMargin: "-40% 0px -40% 0px",
+        rootMargin: "-20% 0px -20% 0px",
         threshold: [0, 0.1, 0.25, 0.5, 0.75, 1],
       }
     );
