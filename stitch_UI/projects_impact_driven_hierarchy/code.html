@@ -1,0 +1,360 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Aaryan Kuchekar - Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#2a2a2b",
+                      "inverse-surface": "#e5e2e3",
+                      "secondary-container": "#454075",
+                      "surface-variant": "#353436",
+                      "error-container": "#93000a",
+                      "surface": "#131314",
+                      "background": "#131314",
+                      "on-secondary-fixed": "#191347",
+                      "on-background": "#e5e2e3",
+                      "surface-tint": "#c6c0ff",
+                      "primary": "#c6c0ff",
+                      "tertiary-fixed": "#ffdcbc",
+                      "secondary-fixed": "#e4dfff",
+                      "outline-variant": "#474554",
+                      "on-tertiary-container": "#3f2300",
+                      "on-tertiary-fixed-variant": "#683d00",
+                      "surface-dim": "#131314",
+                      "surface-container-lowest": "#0e0e0f",
+                      "on-primary-container": "#21008e",
+                      "on-primary-fixed": "#150066",
+                      "tertiary-container": "#cc7f17",
+                      "primary-fixed-dim": "#c6c0ff",
+                      "outline": "#928fa0",
+                      "on-tertiary-fixed": "#2c1700",
+                      "on-primary": "#2700a1",
+                      "primary-fixed": "#e4dfff",
+                      "on-secondary-fixed-variant": "#454075",
+                      "secondary-fixed-dim": "#c6c0fd",
+                      "on-primary-fixed-variant": "#3f2bb8",
+                      "on-error": "#690005",
+                      "tertiary-fixed-dim": "#ffb86a",
+                      "error": "#ffb4ab",
+                      "surface-container-low": "#1c1b1c",
+                      "surface-container-highest": "#353436",
+                      "surface-bright": "#3a393a",
+                      "on-secondary": "#2e2a5d",
+                      "surface-container": "#201f20",
+                      "on-tertiary": "#492900",
+                      "on-secondary-container": "#b4aeeb",
+                      "inverse-on-surface": "#313031",
+                      "inverse-primary": "#5748d0",
+                      "on-surface-variant": "#c8c4d6",
+                      "secondary": "#c6c0fd",
+                      "primary-container": "#8b80ff",
+                      "on-error-container": "#ffdad6",
+                      "tertiary": "#ffb86a",
+                      "on-surface": "#e5e2e3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "32px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "stack-xl": "80px",
+                      "stack-sm": "12px",
+                      "gutter": "24px",
+                      "container-max": "1200px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Geist"
+                      ],
+                      "body-md": [
+                              "Geist"
+                      ],
+                      "headline-lg": [
+                              "Geist"
+                      ],
+                      "headline-sm": [
+                              "Geist"
+                      ],
+                      "body-sm": [
+                              "Geist"
+                      ],
+                      "display-lg": [
+                              "Geist"
+                      ],
+                      "mono-label": [
+                              "JetBrains Mono"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "mono-label": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Custom styles based on Style Guidance */
+        body { background-color: #0A0A0B; color: #e5e2e3; }
+        .bg-level-1 { background-color: #111113; }
+        .bg-level-2 { background-color: #18181B; }
+        .border-hairline { border: 1px solid rgba(255, 255, 255, 0.07); }
+        .border-hairline-hover:hover { border-color: rgba(255, 255, 255, 0.15); }
+        .border-hairline-strong { border: 1px solid rgba(255, 255, 255, 0.10); }
+        .glass-panel { backdrop-filter: saturate(180%) blur(12px); }
+        .text-subtle { color: #8A8A8A; }
+        .text-very-subtle { color: #4A4A4A; }
+        .text-accent { color: #7C6FF7; }
+        .bg-accent-subtle { background-color: rgba(124, 111, 247, 0.10); }
+      </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 rounded-full w-auto min-w-[400px] border border-outline-variant/20 bg-surface-container/80 dark:bg-surface-container/80 backdrop-blur-xl shadow-2xl saturate-180 z-50">
+<div class="flex items-center justify-between px-6 py-3 gap-8">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Aaryan Kuchekar</span>
+<div class="flex gap-4">
+<a class="font-body-md text-body-md text-on-surface-variant font-medium hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant font-medium hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">About</a>
+<a class="font-body-md text-body-md text-primary font-bold hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">Projects</a>
+<a class="font-body-md text-body-md text-on-surface-variant font-medium hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">Hackathons</a>
+<a class="font-body-md text-body-md text-on-surface-variant font-medium hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">Creative</a>
+<a class="font-body-md text-body-md text-on-surface-variant font-medium hover:text-primary transition-all duration-300 hover:scale-105 scale-95" href="#">Contact</a>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-primary hover:text-primary transition-all duration-300 hover:scale-105 scale-95 cursor-pointer">account_circle</span>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[96px] pb-stack-xl max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<!-- Section A: FEATURED WORK -->
+<div class="mb-stack-md">
+<div class="flex justify-between items-center mb-6 border-b border-hairline pb-4">
+<span class="font-mono-label text-mono-label text-very-subtle tracking-widest uppercase">FEATURED WORK</span>
+<span class="font-mono-label text-mono-label text-very-subtle">FEATURED WORK</span>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Featured Card 1: Befit Behit -->
+<div class="bg-level-1 border-hairline-strong rounded-[16px] p-[32px] md:p-[48px] flex flex-col md:flex-row gap-8 hover:scale-[1.01] transition-transform duration-300">
+<div class="flex-1 md:w-[60%] flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<div class="w-2 h-2 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.8)]"></div>
+<span class="font-mono-label text-mono-label text-accent tracking-wide uppercase">DEPLOYED • ACTIVE USE</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-[#EDEDED] mb-4">Befit Behit</h2>
+<p class="font-body-md text-[16px] text-subtle leading-relaxed mb-6 max-w-xl">Built and deployed systems that support the daily operations of a wellness business, helping streamline workflows, improve visibility, and reduce administrative burden.</p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="font-mono-label text-[11px] bg-level-2 border border-hairline px-3 py-1 rounded text-on-surface-variant">Platform</span>
+<span class="font-mono-label text-[11px] bg-level-2 border border-hairline px-3 py-1 rounded text-on-surface-variant">Brand System</span>
+<span class="font-mono-label text-[11px] bg-level-2 border border-hairline px-3 py-1 rounded text-on-surface-variant">Marketing Assets</span>
+<span class="font-mono-label text-[11px] bg-accent-subtle border border-accent/20 px-3 py-1 rounded text-accent">Real Business</span>
+<span class="font-mono-label text-[11px] bg-accent-subtle border border-accent/20 px-3 py-1 rounded text-accent">Active Users</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 mt-auto">
+<span class="font-mono-label text-mono-label text-very-subtle">Next.js</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">Supabase</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">Tailwind</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">PWA</span>
+</div>
+</div>
+<div class="md:w-[40%] bg-level-2 rounded-[12px] aspect-[4/3] border-hairline flex items-center justify-center overflow-hidden group">
+<div class="w-full h-full bg-gradient-to-br from-surface-container-high to-surface-container-lowest opacity-50 group-hover:opacity-80 transition-opacity duration-500"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Featured Card 2: HyperMind -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[16px] p-[28px] hover:scale-[1.01] transition-transform duration-300 flex flex-col h-full">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-2 h-2 rounded-full bg-amber-500"></div>
+<span class="font-mono-label text-mono-label text-amber-500/80 tracking-wide uppercase">TOP 10 GENAI HACKATHON</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-[#EDEDED] mb-3">HyperMind</h3>
+<span class="font-mono-label text-[11px] text-accent tracking-widest uppercase mb-4 block">TEAM LEAD · MULTI-AGENT AI SYSTEM</span>
+<p class="font-body-md text-subtle leading-relaxed mb-6 flex-grow">Led the architectural design and implementation of a multi-agent artificial intelligence system. Focused on systems thinking to coordinate complex agent interactions for automated problem solving.</p>
+<div class="w-full bg-level-2 rounded-[8px] aspect-video border-hairline mt-auto mb-6"></div>
+</div>
+<!-- Featured Card 3: SPARK -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[16px] p-[28px] hover:scale-[1.01] transition-transform duration-300 flex flex-col h-full">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<span class="font-mono-label text-mono-label text-accent tracking-wide uppercase">DEPLOYED • ACTIVE DEVELOPMENT</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-[#EDEDED] mb-3">SPARK</h3>
+<span class="font-mono-label text-[11px] text-accent tracking-widest uppercase mb-4 block">COMMUNITY PLATFORM</span>
+<p class="font-body-md text-subtle leading-relaxed mb-6 flex-grow">Building a comprehensive platform to facilitate student innovation within the RnD Club. Scoped to support collaborative ideation, resource sharing, and iterative project development.</p>
+<div class="w-full bg-level-2 rounded-[8px] aspect-video border-hairline mt-auto mb-6"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section B: SELECTED BUILDS -->
+<div class="mb-stack-xl">
+<div class="flex justify-between items-center mb-6 border-b border-hairline pb-4 mt-12">
+<span class="font-mono-label text-mono-label text-very-subtle tracking-widest uppercase">SELECTED BUILDS</span>
+<span class="font-mono-label text-mono-label text-very-subtle">SELECTED BUILDS</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-[16px]">
+<!-- Build 1: AQUILA -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[12px] p-[24px] transition-all duration-300 hover:bg-level-2 flex flex-col h-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-mono-label text-mono-label text-subtle uppercase">Hackathon Build</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-[#EDEDED] mb-2">AQUILA</h4>
+<p class="font-body-sm text-subtle mb-6 flex-grow">Drone-based delivery simulation prioritizing real-world logistics constraints.</p>
+<div class="flex gap-2 mt-auto">
+<span class="font-mono-label text-mono-label text-very-subtle">C++</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">ROS</span>
+</div>
+</div>
+<!-- Build 2: GlucoTrack -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[12px] p-[24px] transition-all duration-300 hover:bg-level-2 flex flex-col h-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-mono-label text-mono-label text-subtle uppercase">Hackathon Build</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-[#EDEDED] mb-2">GlucoTrack</h4>
+<p class="font-body-sm text-subtle mb-6 flex-grow">Blood sugar tracking application designed with accessibility as the primary constraint.</p>
+<div class="flex gap-2 mt-auto">
+<span class="font-mono-label text-mono-label text-very-subtle">React</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">Firebase</span>
+</div>
+</div>
+<!-- Build 3: Jarvis -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[12px] p-[24px] transition-all duration-300 hover:bg-level-2 flex flex-col h-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-mono-label text-mono-label text-subtle uppercase">Exploration</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-[#EDEDED] mb-2">Jarvis</h4>
+<p class="font-body-sm text-subtle mb-6 flex-grow">Personal AI assistant framework exploring workflow automation and context retention.</p>
+<div class="flex gap-2 mt-auto">
+<span class="font-mono-label text-mono-label text-very-subtle">LLMs</span>
+<span class="font-mono-label text-mono-label text-very-subtle">·</span>
+<span class="font-mono-label text-mono-label text-very-subtle">Python</span>
+</div>
+</div>
+<!-- Build 4: MicroVest -->
+<div class="bg-level-1 border-hairline border-hairline-hover rounded-[12px] p-[24px] transition-all duration-300 hover:bg-level-2 flex flex-col h-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-mono-label text-mono-label text-subtle uppercase">Concept Design</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-[#EDEDED] mb-2">MicroVest</h4>
+<p class="font-body-sm text-subtle mb-6 flex-grow">UX/UI exploration for a student-focused micro-investing platform.</p>
+<div class="flex gap-2 mt-auto">
+<span class="font-mono-label text-mono-label text-very-subtle">Figma</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section C: CURRENTLY BUILDING -->
+<div class="mt-12">
+<div class="flex justify-between items-center mb-6">
+<span class="font-mono-label text-mono-label text-very-subtle tracking-widest uppercase">CURRENTLY BUILDING</span>
+</div>
+<div class="flex flex-col md:flex-row gap-4 overflow-x-auto pb-4 scrollbar-hide">
+<!-- CB 1 -->
+<div class="bg-level-1 border-hairline rounded-[8px] p-4 min-w-[280px] flex-1 flex flex-col gap-2 border-l border-l-accent/30">
+<span class="font-mono-label text-[10px] text-accent uppercase">VALIDATING</span>
+<span class="font-headline-sm text-[16px] text-[#EDEDED]">KiraayaShield</span>
+</div>
+<!-- CB 2 -->
+<div class="bg-level-1 border-hairline rounded-[8px] p-4 min-w-[280px] flex-1 flex flex-col gap-2 border-l border-l-blue-500/30">
+<span class="font-mono-label text-[10px] text-blue-400 uppercase">IN DEVELOPMENT</span>
+<span class="font-headline-sm text-[16px] text-[#EDEDED]">BreakDustin</span>
+</div>
+<!-- CB 3 -->
+<div class="bg-level-1 border-hairline rounded-[8px] p-4 min-w-[280px] flex-1 flex flex-col gap-2 border-l border-l-gray-500/30">
+<span class="font-mono-label text-[10px] text-subtle uppercase">EXPLORING</span>
+<span class="font-headline-sm text-[16px] text-[#EDEDED]">KheetiBaadi</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 border-t border-outline-variant/10 bg-background flat no shadows">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center">
+<span class="font-mono-label text-mono-label text-on-surface opacity-80 hover:opacity-100 transition-opacity">© 2024 Aaryan Kuchekar. Built for performance.</span>
+<div class="flex gap-6">
+<a class="font-mono-label text-mono-label text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-mono-label text-mono-label text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="font-mono-label text-mono-label text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Twitter</a>
+<a class="font-mono-label text-mono-label text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Mail</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>

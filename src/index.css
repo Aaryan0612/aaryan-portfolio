@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@import "./styles/utilities.css";
+
+:root {
+  --canvas: #0a0a0b;
+  --surface-1: #111113;
+  --surface-2: #18181b;
+  --surface-3: #1f1f23;
+  --overlay: rgba(10, 10, 11, 0.85);
+  --ink: #ededed;
+  --ink-muted: #8a8a8a;
+  --ink-faint: #4a4a4a;
+  --accent: #7c6ff7;
+  --accent-subtle: rgba(124, 111, 247, 0.12);
+  --hairline: rgba(255, 255, 255, 0.07);
+  --hairline-hover: rgba(255, 255, 255, 0.14);
+  --status-shipped: #34c759;
+  --status-progress: #ff9f0a;
+  --status-prototype: #0a84ff;
+  --status-muted: #636366;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+  --container-max: 1200px;
+  --pad-desktop: 40px;
+  --pad-mobile: 16px;
+  --section-space-desktop: 96px;
+  --section-space-tablet: 64px;
+  --section-space-mobile: 48px;
+  --dock-height: 104px;
+  color: var(--ink);
+  background: var(--canvas);
+  font-family: "Geist", system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-overlay: var(--overlay);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-faint: var(--ink-faint);
+  --color-accent: var(--accent);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-hairline: var(--hairline);
+  --color-hairline-hover: var(--hairline-hover);
+  --font-sans: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "SFMono-Regular", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(124, 111, 247, 0.28);
+  color: #ffffff;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(124, 111, 247, 0.14), transparent 34%),
+    radial-gradient(circle at 24% 24%, rgba(255, 255, 255, 0.04), transparent 26%);
+}
+
+.hero-primary-button {
+  box-shadow: inset 0 0 0 1px rgba(124, 111, 247, 0.18);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --dock-height: 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-chip,
+  .interactive-button,
+  .interactive-card,
+  .interactive-card-featured,
+  .interactive-icon,
+  .interactive-arrow,
+  .interactive-dot,
+  .interactive-media,
+  .interactive-overlay,
+  .interactive-title-reveal {
+    transition: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

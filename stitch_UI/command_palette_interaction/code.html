@@ -1,0 +1,214 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Aaryan Kuchekar - Command Palette</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#5748d0",
+                        "surface-bright": "#3a393a",
+                        "on-secondary-fixed-variant": "#454075",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#b4aeeb",
+                        "surface-container-highest": "#353436",
+                        "on-primary-fixed-variant": "#3f2bb8",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-tertiary-fixed": "#2c1700",
+                        "inverse-on-surface": "#313031",
+                        "surface-container-low": "#1c1b1c",
+                        "on-tertiary": "#492900",
+                        "on-surface-variant": "#c8c4d6",
+                        "tertiary-container": "#cc7f17",
+                        "surface-variant": "#353436",
+                        "on-background": "#e5e2e3",
+                        "on-tertiary-fixed-variant": "#683d00",
+                        "primary": "#c6c0ff",
+                        "surface-container-high": "#2a2a2b",
+                        "on-tertiary-container": "#3f2300",
+                        "surface-tint": "#c6c0ff",
+                        "on-primary-container": "#21008e",
+                        "outline": "#928fa0",
+                        "primary-fixed": "#e4dfff",
+                        "on-primary-fixed": "#150066",
+                        "tertiary": "#ffb86a",
+                        "on-secondary": "#2e2a5d",
+                        "on-surface": "#e5e2e3",
+                        "tertiary-fixed": "#ffdcbc",
+                        "outline-variant": "#474554",
+                        "secondary-container": "#454075",
+                        "on-primary": "#2700a1",
+                        "surface-container": "#201f20",
+                        "secondary-fixed-dim": "#c6c0fd",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e0f",
+                        "primary-fixed-dim": "#c6c0ff",
+                        "background": "#131314",
+                        "tertiary-fixed-dim": "#ffb86a",
+                        "surface": "#131314",
+                        "on-secondary-fixed": "#191347",
+                        "secondary-fixed": "#e4dfff",
+                        "primary-container": "#8b80ff",
+                        "surface-dim": "#131314",
+                        "secondary": "#c6c0fd",
+                        "inverse-surface": "#e5e2e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-sm": "12px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "stack-md": "32px",
+                        "stack-xl": "80px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Geist"],
+                        "body-md": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "mono-label": ["JetBrains Mono"],
+                        "body-sm": ["Geist"],
+                        "headline-lg-mobile": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["20px", { "lineHeight": "1.4", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+                        "mono-label": ["12px", { "lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .border-hairline { border: 1px solid rgba(255,255,255,0.07); }
+        .glass-panel { backdrop-filter: blur(12px) saturate(180%); -webkit-backdrop-filter: blur(12px) saturate(180%); }
+    </style>
+</head>
+<body class="bg-[#0A0A0B] text-on-surface antialiased min-h-screen relative overflow-hidden">
+<!-- Background Mock Canvas (Dimmed) -->
+<div class="absolute inset-0 z-0 opacity-30 pointer-events-none">
+<!-- Mock Content just to give context -->
+<header class="hidden md:flex fixed top-6 left-1/2 -translate-x-1/2 w-fit rounded-full px-6 py-3 border border-outline-variant/10 bg-surface-container/90 dark:bg-surface-container/90 backdrop-blur-xl shadow-2xl z-10 flex items-center gap-stack-md mx-auto">
+<span class="font-headline-sm text-headline-sm text-on-surface dark:text-on-background font-bold">Aaryan Kuchekar</span>
+<nav class="flex gap-gutter">
+<a class="font-mono-label text-mono-label uppercase tracking-widest text-primary dark:text-primary-fixed-dim font-bold" href="#">Home</a>
+<a class="font-mono-label text-mono-label uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant" href="#">About</a>
+<a class="font-mono-label text-mono-label uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant" href="#">Projects</a>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop pt-32">
+<h1 class="font-display-lg text-display-lg mb-8">Creative Developer &amp; Designer.</h1>
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-8 h-64 bg-[#111113] border-hairline rounded-lg"></div>
+<div class="col-span-4 h-64 bg-[#111113] border-hairline rounded-lg"></div>
+</div>
+</main>
+</div>
+<!-- Active Overlay Container -->
+<div class="fixed inset-0 z-50 flex items-start justify-center pt-32 px-margin-mobile bg-[#0A0A0B]/70 glass-panel">
+<!-- Command Palette Modal (Level 3 Surface) -->
+<div class="w-full max-w-2xl bg-[#1F1F23] rounded-xl border-hairline overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] flex flex-col transform transition-all">
+<!-- Search Row -->
+<div class="flex items-center px-6 py-4 border-b border-hairline">
+<span class="material-symbols-outlined text-on-surface-variant mr-3">search</span>
+<input autofocus="" class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/50 p-0" placeholder="Search commands, projects, or sections..." type="text">
+<kbd class="ml-3 px-2 py-1 bg-[#18181B] rounded border border-hairline font-mono-label text-mono-label text-on-surface-variant whitespace-nowrap">esc</kbd>
+</div>
+<!-- Results Area -->
+<div class="max-h-[614px] overflow-y-auto py-2">
+<!-- Group: Navigate -->
+<div class="px-6 py-2">
+<h3 class="font-mono-label text-mono-label text-on-surface-variant/60 uppercase tracking-widest mb-2">Navigate</h3>
+<ul class="space-y-1">
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg bg-[#7C6FF7]/10 text-[#7C6FF7] transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm">home</span>
+<span class="font-body-md text-body-md">Home</span>
+</div>
+<span class="font-mono-label text-mono-label opacity-70">G H</span>
+</button>
+</li>
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/5 text-on-surface transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">person</span>
+<span class="font-body-md text-body-md">About</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant">G A</span>
+</button>
+</li>
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/5 text-on-surface transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">folder</span>
+<span class="font-body-md text-body-md">Projects</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant">G P</span>
+</button>
+</li>
+</ul>
+</div>
+<!-- Group: Actions -->
+<div class="px-6 py-2 mt-2">
+<h3 class="font-mono-label text-mono-label text-on-surface-variant/60 uppercase tracking-widest mb-2">Actions</h3>
+<ul class="space-y-1">
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/5 text-on-surface transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">light_mode</span>
+<span class="font-body-md text-body-md">Toggle Theme</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant">T</span>
+</button>
+</li>
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/5 text-on-surface transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">content_copy</span>
+<span class="font-body-md text-body-md">Copy Email Address</span>
+</div>
+</button>
+</li>
+<li>
+<button class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/5 text-on-surface transition-colors text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">download</span>
+<span class="font-body-md text-body-md">Download Resume</span>
+</div>
+</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Footer Hints -->
+<div class="px-6 py-3 border-t border-hairline bg-[#111113] flex items-center justify-between gap-4">
+<div class="flex items-center gap-4 text-on-surface-variant font-mono-label text-mono-label">
+<span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 bg-[#18181B] rounded border border-hairline text-[10px]">↑</kbd><kbd class="px-1.5 py-0.5 bg-[#18181B] rounded border border-hairline text-[10px]">↓</kbd> to navigate</span>
+<span class="flex items-center gap-1"><kbd class="px-1.5 py-0.5 bg-[#18181B] rounded border border-hairline text-[10px]">↵</kbd> to select</span>
+</div>
+<div class="font-mono-label text-mono-label text-on-surface-variant/50">
+                     Aaryan Kuchekar
+                 </div>
+</div>
+</div>
+</div>
+</body></html>

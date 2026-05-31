@@ -1,0 +1,219 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Aaryan Kuchekar - Hackathons</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#201f20",
+                        "on-primary-fixed-variant": "#3f2bb8",
+                        "surface-variant": "#353436",
+                        "tertiary-container": "#cc7f17",
+                        "on-primary": "#2700a1",
+                        "error": "#ffb4ab",
+                        "tertiary": "#ffb86a",
+                        "tertiary-fixed": "#ffdcbc",
+                        "on-error": "#690005",
+                        "surface-tint": "#c6c0ff",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#150066",
+                        "primary": "#c6c0ff",
+                        "primary-fixed-dim": "#c6c0ff",
+                        "outline-variant": "#474554",
+                        "on-secondary-fixed-variant": "#454075",
+                        "secondary-fixed": "#e4dfff",
+                        "surface": "#131314",
+                        "on-secondary-container": "#b4aeeb",
+                        "on-secondary": "#2e2a5d",
+                        "on-background": "#e5e2e3",
+                        "inverse-surface": "#e5e2e3",
+                        "background": "#131314",
+                        "surface-container-lowest": "#0e0e0f",
+                        "surface-dim": "#131314",
+                        "on-tertiary": "#492900",
+                        "on-surface-variant": "#c8c4d6",
+                        "secondary": "#c6c0fd",
+                        "tertiary-fixed-dim": "#ffb86a",
+                        "primary-container": "#8b80ff",
+                        "on-secondary-fixed": "#191347",
+                        "outline": "#928fa0",
+                        "inverse-on-surface": "#313031",
+                        "on-surface": "#e5e2e3",
+                        "on-primary-container": "#21008e",
+                        "secondary-container": "#454075",
+                        "on-tertiary-container": "#3f2300",
+                        "surface-container-high": "#2a2a2b",
+                        "surface-bright": "#3a393a",
+                        "inverse-primary": "#5748d0",
+                        "surface-container-highest": "#353436",
+                        "secondary-fixed-dim": "#c6c0fd",
+                        "on-tertiary-fixed-variant": "#683d00",
+                        "primary-fixed": "#e4dfff",
+                        "on-tertiary-fixed": "#2c1700",
+                        "surface-container-low": "#1c1b1c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-xl": "80px",
+                        "margin-desktop": "40px",
+                        "stack-md": "32px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "stack-sm": "12px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-md": ["Geist"],
+                        "mono-label": ["JetBrains Mono"],
+                        "headline-lg": ["Geist"],
+                        "headline-sm": ["Geist"],
+                        "display-lg": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "mono-label": ["12px", { "lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+                        "headline-sm": ["20px", { "lineHeight": "1.4", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="hidden md:flex fixed top-6 left-1/2 -translate-x-1/2 rounded-full px-6 py-2 border border-outline-variant/20 bg-surface-container/80 dark:bg-surface-container/80 backdrop-blur-xl backdrop-saturate-150 border-[0.5px] border-white/10 shadow-2xl flex items-center gap-stack-md z-50">
+<div class="font-mono-label text-mono-label uppercase tracking-widest text-on-surface">
+            Aaryan Kuchekar
+        </div>
+<div class="flex items-center gap-6 font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-200" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-200" href="#">About</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-200" href="#">Projects</a>
+<a class="text-primary font-medium hover:scale-105 transition-transform duration-200 active:scale-95 transition-all" href="#">Hackathons</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-200" href="#">Creative</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-200" href="#">Contact</a>
+</div>
+<button class="text-primary dark:text-primary hover:scale-105 transition-transform duration-200 active:scale-95 transition-all flex items-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-[140px] pb-stack-xl">
+<!-- Section Header -->
+<header class="mb-stack-md">
+<h2 class="font-mono-label text-mono-label uppercase tracking-[0.10em] text-outline-variant mb-4">PROOF OF WORK</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">3 competitions. 2 Top-10 finishes. Real problems. Built under pressure.</p>
+</header>
+<!-- Hackathon Cards Layout -->
+<div class="flex flex-col gap-4">
+<!-- Card 1 -->
+<article class="relative bg-surface border border-outline-variant/20 rounded-xl p-7 overflow-hidden hover:scale-[1.02] transition-transform duration-300">
+<!-- Win Accent -->
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary"></div>
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Left Column -->
+<div class="md:w-[55%] flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">SIH Intercollege Hackathon <span class="text-outline-variant font-body-sm text-body-sm ml-2">2025</span></h3>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-mono-label text-mono-label">Top 10</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface font-mono-label text-mono-label">Team Lead</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface-variant font-mono-label text-mono-label">4 Members</span>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="md:w-[40%] flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<div><span class="text-on-surface font-medium block mb-0.5">Problem:</span> Traffic congestion.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Built:</span> RL agents for signal timing.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Learning:</span> Leadership importance.</div>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="relative bg-surface border border-outline-variant/20 rounded-xl p-7 overflow-hidden hover:scale-[1.02] transition-transform duration-300">
+<!-- Win Accent -->
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary"></div>
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Left Column -->
+<div class="md:w-[55%] flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">GDG GenAI Hackathon <span class="text-outline-variant font-body-sm text-body-sm ml-2">2025</span></h3>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-mono-label text-mono-label">Top 10 Finalist</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface font-mono-label text-mono-label">Team Lead</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface-variant font-mono-label text-mono-label">3 Members</span>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="md:w-[40%] flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<div><span class="text-on-surface font-medium block mb-0.5">Problem:</span> Education gaps.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Built:</span> HyperMind AI platform.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Learning:</span> Personalization at scale.</div>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="relative bg-surface border border-outline-variant/20 rounded-xl p-7 overflow-hidden hover:scale-[1.02] transition-transform duration-300">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Left Column -->
+<div class="md:w-[55%] flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">HackX 4.0 <span class="text-outline-variant font-body-sm text-body-sm ml-2">2026</span></h3>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface font-mono-label text-mono-label">Participant</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface font-mono-label text-mono-label">Team Developer</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high border border-outline-variant/20 text-on-surface-variant font-mono-label text-mono-label">4 Members</span>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="md:w-[40%] flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<div><span class="text-on-surface font-medium block mb-0.5">Problem:</span> Flood detection.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Built:</span> AQUILA climate engine.</div>
+<div><span class="text-on-surface font-medium block mb-0.5">Learning:</span> Designing for noisy data.</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-transparent border-t border-outline-variant/10 w-full py-stack-xl mt-auto">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter">
+<div class="font-headline-sm text-headline-sm text-on-surface">
+                Aaryan Kuchekar
+            </div>
+<div class="font-mono-label text-mono-label text-on-surface-variant">
+                © 2024 Aaryan Kuchekar. Built with precision.
+            </div>
+<div class="flex gap-4 font-mono-label text-mono-label">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Email</a>
+</div>
+</div>
+</footer>
+</body></html>
